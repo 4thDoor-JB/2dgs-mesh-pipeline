@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "2dgs-mesh-pipeline"
+version = "0.1.0"
+description = "High-quality mesh extraction using 2D Gaussian Splatting"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Jordon Bennett", email = "jordonbennett@example.com"}
+]
+requires-python = ">=3.9"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+    "pillow>=9.0",
+    "tqdm>=4.62",
+    "click>=8.0",
+    "pyyaml>=6.0",
+    "plyfile>=0.7",
+    "trimesh>=3.9",
+    "opencv-python>=4.5",
+    "torch>=2.0",
+    "open3d>=0.17",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "black>=23.0",
+    "ruff>=0.1",
+]
+
+[project.scripts]
+2dgs-pipeline = "twodgs_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(2dgs-pipeline status)",
+      "Bash(git clone:*)",
+      "Bash(pip show:*)",
+      "Bash(python:*)",
+      "Bash(pip search:*)"
+    ]
+  }
+}
